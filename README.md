@@ -1,2 +1,5 @@
-# joguinho
-Joguinho em HTML + CSS + Javascript da turma de DESV (Senai)
+# Eiver Raid
+Joguinho em HTML + CSS + Javascript da turma de DEV (Senai)
+
+## Autor 
+Luiza Ferraz
